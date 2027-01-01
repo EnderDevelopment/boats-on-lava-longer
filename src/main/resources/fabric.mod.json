@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "lava_boats",
+  "version": "1.0.0",
+  "name": "Lava Boats",
+  "description": "Client-side mod that makes boats stay in lava for 5 game ticks before taking lava damage.",
+  "environment": "client",
+  "entrypoints": {
+    "main": [
+      "com.enderdevelopment.lavaboats.LavaBoatsMod"
+    ],
+    "client": [
+      "com.enderdevelopment.lavaboats.LavaBoatsClient"
+    ]
+  },
+  "mixins": [
+    "lava_boats.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~1.21.11"
+  }
+}
